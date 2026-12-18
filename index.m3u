@@ -146,6 +146,12 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesPremiere.ae@SD" group-title="UAE",OSN Movies Premiere (720p)
 http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" group-title="UAE",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
+#EXTINF:-1 tvg-id="MBC3.ae@SD" group-title="UAE",MBC 3 (1080p)
+http://185.9.2.18/chid_376/index.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" group-title="UAE",Al Safwa (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 
 #EXTINF:-1 tvg-id="功夫" group-title="chowmovie",功夫
 https://p.okokserver.com/link/f_hhu_0e7b2324633c803f07828968dc9b2b10.m3u8
